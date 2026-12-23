@@ -6,7 +6,7 @@ A wearable frame that helps a person stand up. Thigh-muscle signals (EMG) show t
 
 *Photo of the original prototype.*
 
-**[Project page](https://a-khan2002.github.io/projects/lower-limb-exoskeleton-stm32/)** · Part of the [embedded projects collection](../README.md)
+**[Project page](https://a-khan2002.github.io/lower-limb-exoskeleton-stm32/)** · Part of the [embedded projects collection](https://github.com/A-khan2002/projects)
 
 > **Status:** The project notes report that the firmware compiles and its logic tests pass. It has **not yet been run on the finished hardware**, so check each output step by step.
 
